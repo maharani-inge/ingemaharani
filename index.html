@@ -3,7 +3,7 @@
 <title>Inge Maharani portfolio</title>
 <meta name="description" content="Portfolio of Inge Maharani, freelance social media specialist: case studies, reels and results.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif:ital@1&family=Newsreader:ital,opsz,wght@1,6..72,400&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--ink:#1d2433;--sky:#b9d0f7;--butter:#fff2c4;--red:#d93a22}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
@@ -18,38 +18,46 @@ i{font-family:Newsreader,Georgia,serif;font-weight:400;letter-spacing:-.02em;fon
 </style></head><body>
 
 <style>
-nav{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px max(5vw,18px);background:#b9d0f7e6;backdrop-filter:blur(10px)}
-nav>a:first-child{font:italic 30px/1 Newsreader,serif;color:inherit;text-decoration:none}
-nav div{display:flex;gap:6px}nav div a{padding:11px 14px;color:inherit;text-decoration:none;border-radius:99px}nav div a:hover{background:#ffffff80}
-@media(max-width:680px){nav div{display:none}}
-.hero{background:linear-gradient(#b9d0f7,#d5e2fa 45%,var(--butter));padding:clamp(36px,6vw,76px) 18px 0;text-align:center;overflow:hidden}
-.hero h1{font-size:clamp(40px,7.2vw,78px);max-width:13em;margin:auto}
-.hero>p{max-width:35em;margin:20px auto 26px;font-size:18px}
-.avail{display:inline-block;margin-bottom:20px;padding:7px 16px;border-radius:99px;background:#fff;font-size:15px;font-weight:500}
-.fan{display:flex;justify-content:center;margin:clamp(40px,5vw,64px) auto 0;padding-bottom:64px}
-.fan a{--r:0deg;--y:0px;position:relative;flex:0 0 clamp(128px,17vw,206px);aspect-ratio:9/14;margin:0 -7px;border-radius:22px;overflow:hidden;color:#fff;text-align:left;text-decoration:none;border:3px solid #fff;box-shadow:0 14px 30px #1d243333;transform:translateY(var(--y)) rotate(var(--r));transition:transform .3s;animation:up .7s backwards}
-.fan a:nth-child(1){--r:-12deg;--y:46px}.fan a:nth-child(2){--r:-6deg;--y:12px;animation-delay:.07s}.fan a:nth-child(3){z-index:1;animation-delay:.14s}.fan a:nth-child(4){--r:6deg;--y:12px;animation-delay:.21s}.fan a:nth-child(5){--r:12deg;--y:46px;animation-delay:.28s}
-.fan a:hover{transform:translateY(calc(var(--y) - 14px)) rotate(var(--r));z-index:2}
-@keyframes up{from{transform:translateY(140px)}}
-.fan img{width:100%;height:100%;object-fit:cover}
-.fan span{position:absolute;inset:auto 0 0;padding:44px 14px 13px;background:linear-gradient(transparent,#000000c4);font-size:14px;line-height:1.3}.fan b{display:block;font-size:17px;font-weight:600}
-.fan a:nth-child(n+4){text-align:right}.fan a:nth-child(4){z-index:1}.fan a:nth-child(3){z-index:2}.fan a:hover{z-index:3}
-@media(max-width:680px){.fan a:not(:nth-child(3)) span{display:none}}
-@media(max-width:680px){.fan a{margin:0 -14px}.fan span{font-size:13px;padding-inline:18px}.fan b{font-size:15px}}
+.nav{position:fixed;z-index:9;top:18px;left:50%;width:min(390px,100vw - 28px);transform:translateX(-50%);padding:6px;border-radius:34px;background:#12151d;color:#fff}
+.pill{display:flex;align-items:center;justify-content:space-between}.pill a{padding:8px;color:inherit;text-decoration:none;font:italic 29px/1 "Instrument Serif",serif;letter-spacing:-.02em;text-transform:uppercase}
+.pill button{width:62px;height:46px;border:0;border-radius:99px;display:grid;place-items:center;color:#fff;background:#363a45;cursor:pointer}.pill button:hover{background:#4a4f5d}.pill .burger{background:var(--red)}.pill .burger:hover{background:#e9503a}
+.nav :focus-visible{outline-color:#fff;outline-offset:-4px}
+.burger i{grid-area:1/1;width:32px;height:2px;background:#fff;transition:transform .3s}.burger i:first-child{transform:translateY(-8px)}.burger i:last-child{transform:translateY(8px)}
+[aria-expanded=true] i:first-child{transform:rotate(45deg)}[aria-expanded=true] i:nth-child(2){transform:scaleX(0)}[aria-expanded=true] i:last-child{transform:rotate(-45deg)}
+.menu{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.8,.2,1)}.menu.open{grid-template-rows:1fr}
+.menu>div{overflow:hidden auto;max-height:calc(100dvh - 96px);scrollbar-width:thin;scrollbar-color:#555b6b transparent;visibility:hidden;transition:visibility .45s}.menu.open>div{visibility:visible}
+.menu h2{margin:20px 14px 6px;color:#b4bac8;font-size:15px;font-weight:500;letter-spacing:0}
+.menu a{display:block;overflow:hidden;color:inherit;text-decoration:none}.menu a span{position:relative;display:block;transition:transform .35s cubic-bezier(.2,.8,.2,1)}.menu a span::after{content:attr(data-t);position:absolute;top:100%;left:0;color:#ff8a75}
+@media(hover:hover){.menu a:hover span{transform:translateY(-100%)}}
+.big a{padding:0 14px;height:47px;font:italic 42px/47px "Instrument Serif",serif;letter-spacing:-.02em;text-transform:uppercase}
+.small{display:grid;grid-template-columns:1fr 1fr}.small a,.menu .m{padding:0 14px;height:44px;line-height:44px;font-size:16px}.menu .m{margin-bottom:10px}
+.hero{--x:0;--y:0;position:relative;height:100svh;min-height:600px;max-height:1200px;background:#9fbff4;overflow:hidden}
+.col{position:absolute;top:0;width:clamp(92px,8.8vw,150px);height:100%;transform:translate(calc(var(--x)*-14px),calc(var(--y)*-10px))}.col.o{width:clamp(76px,10.6vw,180px);transform:translate(calc(var(--x)*-26px),calc(var(--y)*-18px))}
+.l.o{left:1.7vw}.l{left:calc(1.7vw + clamp(76px,10.6vw,180px))}.r.o{right:1.7vw}.r{right:calc(1.7vw + clamp(76px,10.6vw,180px))}
+.col>div{animation:drift 46s linear infinite}.col:nth-child(2)>div{animation-duration:60s;animation-direction:reverse}.col:nth-child(3)>div{animation-duration:54s;animation-delay:-20s}.col:nth-child(4)>div{animation-duration:50s;animation-direction:reverse;animation-delay:-9s}
+@keyframes drift{to{transform:translateY(-50%)}}.col:hover>div,.col:focus-within>div,.still .col>div{animation-play-state:paused}
+.col a{position:relative;display:block;aspect-ratio:4/5;margin-bottom:clamp(150px,27svh,300px);color:#fff;transition:transform .35s}.col a img,.col a video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.col span{position:absolute;left:0;bottom:0;padding:5px 9px;background:#12151d;font-size:14px;line-height:1.3;opacity:0;transition:opacity .2s}.col a:hover,.col a:focus-visible{transform:scale(1.14);z-index:2}.col a:hover span,.col a:focus-visible span{opacity:1}
+.me{position:absolute;bottom:0;left:50%;height:calc(100% - 78px);width:auto;max-width:none;pointer-events:none;transform:translate(calc(-50% + var(--x)*12px),calc(var(--y)*6px + 6px))}
+.say{position:absolute;inset:auto 0 clamp(104px,14.5svh,150px);text-align:center;font:italic 400 min(3.3vw,6svh)/1 "Instrument Serif",serif;letter-spacing:-.02em;pointer-events:none;transform:translate(calc(var(--x)*-8px),calc(var(--y)*-5px))}
+.say em{display:block;font-size:min(10.1vw,20svh);line-height:.86;letter-spacing:-.045em;text-transform:uppercase;white-space:nowrap}.say em span{display:inline-block;margin:0 .1em}
+.say b{display:inline-block;font-weight:400;pointer-events:auto;animation:rise .9s calc(var(--i)*45ms) cubic-bezier(.2,.9,.2,1) backwards;translate:0 var(--l,0);transition:translate .25s ease-out}@keyframes rise{from{opacity:0;transform:translateY(60%) rotate(8deg)}}
+.foot{position:absolute;inset:auto 1.7vw 22px;min-height:48px;pointer-events:none}.foot p{width:min(27em,64svh);margin:auto;text-align:center;text-wrap:balance;font-size:16px;line-height:1.4}.foot .btn{position:absolute;right:0;bottom:0;pointer-events:auto}
+@media(min-width:761px) and (max-aspect-ratio:1/1){.say{font-size:5.2vw}.say em{font-size:15.5vw}}
+@media(max-width:760px){.hero{display:flex;flex-direction:column;height:auto;min-height:100svh;max-height:none}.stage{position:relative;flex:1;min-height:500px;overflow:hidden}.col:not(.o){display:none}.col.o{width:23vw}
+.me{height:min(calc(100% - 84px),136vw)}.say{bottom:14px;font-size:7.4vw}.say em{font-size:24vw;line-height:.8;margin-top:6px}.say em span{display:block;margin:0}
+.foot{position:relative;inset:auto;pointer-events:auto;padding:22px 18px 28px;background:var(--butter)}.foot p{width:auto;margin:0 0 18px;text-align:left}.foot .btn{position:static}}
 </style>
-<nav><a href="#top">Rani</a><div><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#about">About</a></div><a class="btn" href="#contact">Work with me</a></nav>
-<header class="hero" id="top">
-<p class="avail" style="margin-top:0">Freelance social media specialist</p>
-<h1>Not just posting. Making people <i>stop scrolling</i></h1>
-<p>I’m Inge Maharani, or Rani. I plan, write and create social content that catches attention and builds real connections between brands and people.</p>
-<a class="btn" href="#work">See my work</a>
-<div class="fan">
-<a href="#jajan"><img src="img/jr2.jpg" alt="Reel still of a table of Indonesian snacks and coffee"><span><b>Jajan Si Manis</b>187.8K total views</span></a>
-<a href="#hero-travel"><img src="img/h1.jpg" alt="Post with two people wrapped in beach towels"><span><b>HERO Travel</b>17,231 reach</span></a>
-<a href="#pondi"><img src="img/p1.jpg" alt="Post of a woman in chilli hair curlers with noodles and beer"><span><b>Pondi</b>1.29M total views</span></a>
-<a href="#gemas"><img src="img/g3.jpg" alt="Host speaking on the GEMAS Talk stage"><span><b>GEMAS Talk</b>YouTube talkshow</span></a>
-<a href="#eyerizz"><img src="img/ey1.jpg" alt="Post of a woman in tinted glasses biting a burger"><span><b>Eyerizz</b>8.2M+ organic views</span></a>
-</div></header>
+<nav class="nav" aria-label="Main"><div class="pill"><button id="motion" aria-label="Pause motion"><svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg></button><a href="#top">Inge Maharani</a><button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button></div>
+<div class="menu" id="menu"><div><h2>Navigation</h2><div class="big"><a href="#top"><span data-t="Home">Home</span></a><a href="#work"><span data-t="Work">Work</span></a><a href="#services"><span data-t="Services">Services</span></a><a href="#process"><span data-t="Process">Process</span></a><a href="#about"><span data-t="About">About</span></a><a href="#contact"><span data-t="Contact">Contact</span></a></div><h2>Brands</h2><div class="small"><a href="#pondi"><span data-t="Pondi">Pondi</span></a><a href="#hero-travel"><span data-t="HERO Travel">HERO Travel</span></a><a href="#eyerizz"><span data-t="Eyerizz">Eyerizz</span></a><a href="#bali-buda"><span data-t="Bali Buda">Bali Buda</span></a><a href="#luna-sol"><span data-t="Luna &amp; Sol">Luna &amp; Sol</span></a><a href="#thyme-caramel"><span data-t="Thyme &amp; Caramel">Thyme &amp; Caramel</span></a><a href="#kaiana-spa"><span data-t="Kaiana Spa">Kaiana Spa</span></a><a href="#jajan"><span data-t="Jajan Si Manis">Jajan Si Manis</span></a><a href="#gemas"><span data-t="GEMAS Talk">GEMAS Talk</span></a></div><h2>Say hello</h2><a class="m" href="mailto:ingemhrn@gmail.com"><span data-t="ingemhrn@gmail.com">ingemhrn@gmail.com</span></a></div></div></nav>
+<header class="hero" id="top"><div class="stage">
+<div class="col l o"><div><a href="#pondi" data-r="pv3"><img src="v/pv3.jpg" alt="Pondi"><span>Pondi</span></a><a href="#kaiana-spa" data-r="kv5"><img src="v/kv5.jpg" alt="Kaiana Spa"><span>Kaiana Spa</span></a><a href="#bali-buda" data-r="bv4"><img src="v/bv4.jpg" alt="Bali Buda"><span>Bali Buda</span></a><a href="#pondi" data-r="pv3" tabindex="-1" aria-hidden="true"><img src="v/pv3.jpg" alt="Pondi"><span>Pondi</span></a><a href="#kaiana-spa" data-r="kv5" tabindex="-1" aria-hidden="true"><img src="v/kv5.jpg" alt="Kaiana Spa"><span>Kaiana Spa</span></a><a href="#bali-buda" data-r="bv4" tabindex="-1" aria-hidden="true"><img src="v/bv4.jpg" alt="Bali Buda"><span>Bali Buda</span></a></div></div>
+<div class="col l"><div><a href="#eyerizz" data-r="ev1"><img src="v/ev1.jpg" alt="Eyerizz"><span>Eyerizz</span></a><a href="#hero-travel" data-r="hv4"><img src="v/hv4.jpg" alt="HERO Travel"><span>HERO Travel</span></a><a href="#thyme-caramel" data-r="tv4"><img src="v/tv4.jpg" alt="Thyme &amp; Caramel"><span>Thyme &amp; Caramel</span></a><a href="#eyerizz" data-r="ev1" tabindex="-1" aria-hidden="true"><img src="v/ev1.jpg" alt="Eyerizz"><span>Eyerizz</span></a><a href="#hero-travel" data-r="hv4" tabindex="-1" aria-hidden="true"><img src="v/hv4.jpg" alt="HERO Travel"><span>HERO Travel</span></a><a href="#thyme-caramel" data-r="tv4" tabindex="-1" aria-hidden="true"><img src="v/tv4.jpg" alt="Thyme &amp; Caramel"><span>Thyme &amp; Caramel</span></a></div></div>
+<div class="col r"><div><a href="#bali-buda" data-r="bv6"><img src="v/bv6.jpg" alt="Bali Buda"><span>Bali Buda</span></a><a href="#luna-sol" data-r="lv1"><img src="v/lv1.jpg" alt="Luna &amp; Sol"><span>Luna &amp; Sol</span></a><a href="#eyerizz" data-r="ev6"><img src="v/ev6.jpg" alt="Eyerizz"><span>Eyerizz</span></a><a href="#bali-buda" data-r="bv6" tabindex="-1" aria-hidden="true"><img src="v/bv6.jpg" alt="Bali Buda"><span>Bali Buda</span></a><a href="#luna-sol" data-r="lv1" tabindex="-1" aria-hidden="true"><img src="v/lv1.jpg" alt="Luna &amp; Sol"><span>Luna &amp; Sol</span></a><a href="#eyerizz" data-r="ev6" tabindex="-1" aria-hidden="true"><img src="v/ev6.jpg" alt="Eyerizz"><span>Eyerizz</span></a></div></div>
+<div class="col r o"><div><a href="#pondi" data-r="pv5"><img src="v/pv5.jpg" alt="Pondi"><span>Pondi</span></a><a href="#jajan"><img src="img/jr2.jpg" alt="Jajan Si Manis"><span>Jajan Si Manis</span></a><a href="#gemas"><img src="img/g3.jpg" alt="GEMAS Talk"><span>GEMAS Talk</span></a><a href="#pondi" data-r="pv5" tabindex="-1" aria-hidden="true"><img src="v/pv5.jpg" alt="Pondi"><span>Pondi</span></a><a href="#jajan" tabindex="-1" aria-hidden="true"><img src="img/jr2.jpg" alt="Jajan Si Manis"><span>Jajan Si Manis</span></a><a href="#gemas" tabindex="-1" aria-hidden="true"><img src="img/g3.jpg" alt="GEMAS Talk"><span>GEMAS Talk</span></a></div></div>
+<img class="me" src="img/rani-cut.webp" width="596" height="760" alt="Inge Maharani, smiling slightly, in an off-shoulder white top">
+<h1 class="say" aria-label="Not just posting. Making people stop scrolling">Not just posting. Making people<em aria-hidden="true"><span><b style="--i:4">S</b><b style="--i:5">t</b><b style="--i:6">o</b><b style="--i:7">p</b></span><span><b style="--i:8">S</b><b style="--i:9">c</b><b style="--i:10">r</b><b style="--i:11">o</b><b style="--i:12">l</b><b style="--i:13">l</b><b style="--i:14">i</b><b style="--i:15">n</b><b style="--i:16">g</b></span></em></h1></div>
+<div class="foot"><p>I’m Inge Maharani, or Rani, a freelance social media specialist. I plan, write and create content that builds real connections between brands and people.</p><a class="btn" href="#work">See my work</a></div></header>
 
 <style>
 .case{background:var(--c)}.top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,6vw,88px);align-items:center}
@@ -211,10 +219,24 @@ box.onclose=()=>{film.pause();film.removeAttribute('src');film.load();sync()};
 // Reels play by themselves, muted, only while they are on screen
 const autos=[...document.querySelectorAll('.auto')],stops=document.querySelectorAll('.stop'),seen=new Set();
 let on=!matchMedia('(prefers-reduced-motion:reduce)').matches;
-function sync(){for(const v of autos){v.muted=true;if(on&&!box.open&&seen.has(v))v.play().catch(()=>{});else v.pause()}stops.forEach(b=>b.textContent=on?'Pause':'Play')}
+function sync(){document.documentElement.classList.toggle('still',!on);const m=document.getElementById('motion');m.setAttribute('aria-label',on?'Pause motion':'Play motion');m.querySelector('path').setAttribute('d',on?'M3 2h4v14H3zM11 2h4v14h-4z':'M4 2l12 7-12 7z');for(const v of autos){v.muted=true;if(on&&!box.open&&seen.has(v))v.play().catch(()=>{});else v.pause()}stops.forEach(b=>b.textContent=on?'Pause':'Play')}
 stops.forEach(b=>b.onclick=()=>{on=!on;sync()});
 const eye=new IntersectionObserver(es=>{for(const e of es)e.isIntersecting?seen.add(e.target):seen.delete(e.target);sync()},{threshold:.35});
 autos.forEach(v=>eye.observe(v));sync();
+// Opening screen: menu, pointer parallax, letters that lift, reels that play on hover
+const root=document.documentElement,hero=document.getElementById('top'),bur=document.querySelector('.burger'),menu=document.getElementById('menu'),mo=document.getElementById('motion');
+const show=s=>{menu.classList.toggle('open',s);bur.setAttribute('aria-expanded',s);bur.setAttribute('aria-label',s?'Close menu':'Menu')};
+bur.onclick=()=>show(!menu.classList.contains('open'));menu.onclick=e=>{if(e.target.closest('a'))show(false)};
+document.addEventListener('click',e=>{if(!e.target.closest('.nav'))show(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open')){show(false);bur.focus()}});
+mo.onclick=()=>{on=!on;sync()};
+const chars=[...hero.querySelectorAll('.say b')];
+if(matchMedia('(hover:hover)').matches){
+  hero.onpointermove=e=>{if(!on)return;hero.style.setProperty('--x',(e.clientX/innerWidth*2-1).toFixed(3));hero.style.setProperty('--y',(e.clientY/innerHeight*2-1).toFixed(3));
+    const at=chars.map(c=>c.getBoundingClientRect());chars.forEach((c,i)=>{const r=at[i],d=Math.hypot(e.clientX-r.left-r.width/2,e.clientY-r.top-r.height/2);c.style.setProperty('--l',-Math.max(0,1-d/220)*26+'px')})};
+  hero.onpointerleave=()=>chars.forEach(c=>c.style.setProperty('--l','0px'));
+  hero.querySelectorAll('[data-r]').forEach(a=>{a.onpointerenter=()=>{if(!on||a.querySelector('video'))return;const v=document.createElement('video');v.muted=v.loop=v.playsInline=true;v.poster=`v/${a.dataset.r}.jpg`;v.src=`v/${a.dataset.r}-s.mp4`;a.querySelector('img').after(v);v.play().catch(()=>{})};a.onpointerleave=()=>a.querySelector('video')?.remove()});
+}
 const c=document.getElementById('copy');
 c.onclick=async()=>{try{await navigator.clipboard.writeText('ingemhrn@gmail.com');c.textContent='Copied'}catch{c.textContent='Select the address above to copy'}setTimeout(()=>c.textContent='Copy email',2500)};
 }
